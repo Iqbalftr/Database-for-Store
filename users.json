@@ -1,3 +1,22 @@
 {
-  "admin": "admin123"
+  "users": [
+    {
+      "uid": "admin",
+      "name": "Administrator",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "uid": "user1",
+      "name": "Staff One",
+      "password": "user1pass",
+      "role": "client"
+    },
+    {
+      "uid": "user2",
+      "name": "Staff Two",
+      "password": "user2pass",
+      "role": "client"
+    }
+  ]
 }
