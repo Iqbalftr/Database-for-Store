@@ -7,6 +7,7 @@
       "department": "IT",
       "phone": "",
       "role": "admin",
+      "read_only": false,
       "active": true,
       "password": "admin123"
     },
@@ -17,6 +18,7 @@
       "department": "Engineering",
       "phone": "",
       "role": "client",
+      "read_only": true,
       "active": true,
       "password": "user1pass"
     },
@@ -27,6 +29,7 @@
       "department": "Accounts",
       "phone": "",
       "role": "client",
+      "read_only": true,
       "active": true,
       "password": "user2pass"
     }
