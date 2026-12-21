@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "uid": "admin",
+      "name": "Administrator",
+      "email": "admin@company.com",
+      "department": "IT",
+      "phone": "",
+      "role": "admin",
+      "read_only": false,
+      "active": true,
+      "password": "admin123"
+    },
+    {
+      "uid": "user1",
+      "name": "Staff One",
+      "email": "user1@company.com",
+      "department": "Engineering",
+      "phone": "",
+      "role": "client",
+      "read_only": true,
+      "active": true,
+      "password": "user1pass"
+    },
+    {
+      "uid": "user2",
+      "name": "Staff Two",
+      "email": "user2@company.com",
+      "department": "Accounts",
+      "phone": "",
+      "role": "client",
+      "read_only": true,
+      "active": true,
+      "password": "user2pass"
+    }
+  ]
+}
