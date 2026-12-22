@@ -1,8 +1,10 @@
 {
-  "url": "https://numbers-completed-predictions-learners.trycloudflare.com",
+  "url": "",
   "lan_url": "http://192.168.10.114:8080",
   "token": "y_1tXCkNp8shhA9Y",
-  "updated_at": "2026-12-22T06:27:43",
+  "online": true,
+  "updated_at": "2026-12-22T06:36:25",
   "server_id": "desktop-1dkup72",
-  "server_name": "Testing"
+  "server_name": "Testing",
+  "instance_id": "d27b249bf690eab7"
 }
