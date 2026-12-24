@@ -1,9 +1,9 @@
 {
-  "url": "https://cursor-arena-java-series.trycloudflare.com",
+  "url": "",
   "lan_url": "http://192.168.10.114:8080",
   "token": "y_1tXCkNp8shhA9Y",
-  "online": true,
-  "updated_at": "2026-12-24T02:48:58",
+  "online": false,
+  "updated_at": "2026-12-24T03:01:35",
   "server_id": "desktop-1dkup72",
   "server_name": "Testing",
   "instance_id": "d27b249bf690eab7"
