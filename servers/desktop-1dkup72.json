@@ -2,8 +2,8 @@
   "url": "",
   "lan_url": "http://192.168.10.114:8080",
   "token": "y_1tXCkNp8shhA9Y",
-  "online": false,
-  "updated_at": "2026-12-24T03:10:09",
+  "online": true,
+  "updated_at": "2026-12-24T03:12:54",
   "server_id": "desktop-1dkup72",
   "server_name": "Testing",
   "instance_id": "d27b249bf690eab7"
