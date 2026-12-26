@@ -1,9 +1,9 @@
 {
-  "url": "https://grand-tim-subscribers-atomic.trycloudflare.com",
-  "lan_url": "http://192.168.10.114:8080",
+  "url": "",
+  "lan_url": "http://192.168.10.119:8080",
   "token": "y_1tXCkNp8shhA9Y",
-  "online": true,
-  "updated_at": "2026-12-24T08:11:42",
+  "online": false,
+  "updated_at": "2026-12-26T12:53:39",
   "server_id": "desktop-1dkup72",
   "server_name": "Testing",
   "instance_id": "d27b249bf690eab7"
