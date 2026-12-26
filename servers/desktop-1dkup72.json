@@ -1,9 +1,9 @@
 {
-  "url": "https://happening-arrive-ruby-layer.trycloudflare.com",
+  "url": "",
   "lan_url": "http://192.168.10.104:8080",
   "token": "y_1tXCkNp8shhA9Y",
-  "online": true,
-  "updated_at": "2026-12-26T15:42:00",
+  "online": false,
+  "updated_at": "2026-12-26T16:11:06",
   "server_id": "desktop-1dkup72",
   "server_name": "Testing",
   "instance_id": "d27b249bf690eab7"
