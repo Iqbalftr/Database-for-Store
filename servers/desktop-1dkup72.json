@@ -1,9 +1,9 @@
 {
-  "url": "https://day-train-oils-primary.trycloudflare.com",
-  "lan_url": "http://192.168.10.117:8080",
+  "url": "",
+  "lan_url": "http://192.168.10.112:8080",
   "token": "y_1tXCkNp8shhA9Y",
   "online": true,
-  "updated_at": "2026-12-31T08:41:25",
+  "updated_at": "2027-01-01T03:27:53",
   "server_id": "desktop-1dkup72",
   "server_name": "Testing",
   "instance_id": "d27b249bf690eab7"
